@@ -1,0 +1,15 @@
+<div class="auth-container">
+  <h2>Login da Paróquia</h2>
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+    <div>
+      <label for="email">Email</label>
+      <input id="email" type="email" pInputText formControlName="email" required />
+    </div>
+    <div>
+      <label for="password">Senha</label>
+      <input id="password" type="password" pInputText formControlName="password" required />
+    </div>
+    <p-button label="Entrar" type="submit" [disabled]="!loginForm.valid"></p-button>
+  </form>
+  <p>Ainda não tem conta? <a routerLink="/auth/register">Registar-se</a></p>
+</div>

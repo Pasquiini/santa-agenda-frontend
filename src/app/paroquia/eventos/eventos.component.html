@@ -1,0 +1,32 @@
+<div class="eventos-container">
+  <h2>Gestão de Eventos Litúrgicos</h2>
+
+  <div *ngIf="isLoading" class="loading-message">
+    <p>A carregar eventos...</p>
+  </div>
+
+  <div *ngIf="errorMessage" class="error-message">
+    <p>{{ errorMessage }}</p>
+  </div>
+
+  <div *ngIf="!isLoading && !errorMessage">
+    <button class="create-button">Criar Novo Evento</button>
+
+    <div class="eventos-list" *ngIf="eventos.length > 0; else noEvents">
+      <ul>
+        <li *ngFor="let evento of eventos">
+          <h3>{{ evento.titulo }}</h3>
+          <p><strong>Tipo:</strong> {{ evento.tipo }}</p>
+          <p><strong>Data:</strong> {{ evento.data_inicio | date:'short' }} - {{ evento.data_fim | date:'short' }}</p>
+          <p><strong>Status:</strong> {{ evento.status }}</p>
+        </li>
+      </ul>
+    </div>
+
+    <ng-template #noEvents>
+      <div class="no-events-message">
+        <p>Ainda não há eventos criados.</p>
+      </div>
+    </ng-template>
+  </div>
+</div>

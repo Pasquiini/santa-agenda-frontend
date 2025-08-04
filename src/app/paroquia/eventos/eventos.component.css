@@ -1,0 +1,54 @@
+/* src/app/paroquia/eventos/eventos.component.css */
+
+.eventos-container {
+  padding: 20px;
+}
+
+.eventos-container h2 {
+  color: var(--color-primary-dark);
+  border-bottom: 2px solid var(--color-secondary-light);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.create-button {
+  margin-bottom: 20px;
+  background-color: var(--color-primary-medium);
+}
+
+.eventos-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.eventos-list li {
+  background-color: var(--color-background-dark);
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.eventos-list li h3 {
+  margin: 0 0 10px 0;
+  color: var(--color-primary-dark);
+}
+
+.eventos-list li p {
+  margin: 5px 0;
+}
+
+.loading-message, .error-message, .no-events-message {
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.error-message {
+  background-color: #ffe6e6;
+  color: #c00;
+  border: 1px solid #c00;
+}
